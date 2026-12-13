@@ -9,10 +9,10 @@ public static class Catalogue
         (2, "Convert Celsius to Fahrenheit", () => { Practice.E02_CelsiusToFahrenheit.Demo.Run(); return Task.CompletedTask; }),
         (3, "Calculate Simple Interest", () => { Practice.E03_SimpleInterest.Demo.Run(); return Task.CompletedTask; }),
         (4, "Check Whether a Number Is Even", () => { Practice.E04_EvenNumber.Demo.Run(); return Task.CompletedTask; }),
+        (5, "Find the Largest of Three Numbers", () => { Practice.E05_LargestOfThree.Demo.Run(); return Task.CompletedTask; }),
 
 
 
 
-        
     ];
 }
