@@ -10,7 +10,13 @@ public static class Catalogue
         (3, "Calculate Simple Interest", () => { Practice.E03_SimpleInterest.Demo.Run(); return Task.CompletedTask; }),
         (4, "Check Whether a Number Is Even", () => { Practice.E04_EvenNumber.Demo.Run(); return Task.CompletedTask; }),
         (5, "Find the Largest of Three Numbers", () => { Practice.E05_LargestOfThree.Demo.Run(); return Task.CompletedTask; }),
+        (6, "Build a Grade Calculator", () => { Practice.E06_GradeCalculator.Demo.Run(); return Task.CompletedTask; }),
 
+
+
+
+
+        
 
 
 
