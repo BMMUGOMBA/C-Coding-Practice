@@ -1,0 +1,11 @@
+// Generated list of every exercise.
+namespace Practice;
+
+public static class Catalogue
+{
+    public static readonly (int Number, string Title, Func<Task> Run)[] All =
+    [
+        (1, "Define a Record for an Immutable Point", () => { Practice.E01_RecordPoint.Demo.Run(); return Task.CompletedTask; }),
+
+    ];
+}
