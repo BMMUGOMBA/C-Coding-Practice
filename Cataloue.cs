@@ -12,7 +12,7 @@ public static class Catalogue
         (5, "Find the Largest of Three Numbers", () => { Practice.E05_LargestOfThree.Demo.Run(); return Task.CompletedTask; }),
         (6, "Build a Grade Calculator", () => { Practice.E06_GradeCalculator.Demo.Run(); return Task.CompletedTask; }),
         (7, "Check Whether a Year Is a Leap Year", () => { Practice.E07_LeapYear.Demo.Run(); return Task.CompletedTask; }),
-
+        (8, "Build a Basic Calculator", () => { Practice.E08_BasicCalculator.Demo.Run(); return Task.CompletedTask; }),
 
 
 
