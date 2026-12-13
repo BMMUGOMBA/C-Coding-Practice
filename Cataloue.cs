@@ -6,6 +6,7 @@ public static class Catalogue
     public static readonly (int Number, string Title, Func<Task> Run)[] All =
     [
         (1, "Define a Record for an Immutable Point", () => { Practice.E01_RecordPoint.Demo.Run(); return Task.CompletedTask; }),
+        (2, "Convert Celsius to Fahrenheit", () => { Practice.E02_CelsiusToFahrenheit.Demo.Run(); return Task.CompletedTask; }),
 
     ];
 }
