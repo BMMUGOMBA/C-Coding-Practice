@@ -7,7 +7,12 @@ public static class Catalogue
     [
         (1, "Define a Record for an Immutable Point", () => { Practice.E01_RecordPoint.Demo.Run(); return Task.CompletedTask; }),
         (2, "Convert Celsius to Fahrenheit", () => { Practice.E02_CelsiusToFahrenheit.Demo.Run(); return Task.CompletedTask; }),
-         (3, "Calculate Simple Interest", () => { Practice.E03_SimpleInterest.Demo.Run(); return Task.CompletedTask; }),
+        (3, "Calculate Simple Interest", () => { Practice.E03_SimpleInterest.Demo.Run(); return Task.CompletedTask; }),
+        (4, "Check Whether a Number Is Even", () => { Practice.E04_EvenNumber.Demo.Run(); return Task.CompletedTask; }),
 
+
+
+
+        
     ];
 }
